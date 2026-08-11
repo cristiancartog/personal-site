@@ -27,9 +27,7 @@ function App() {
             <Hobbies/>
             <Languages/>
             <Navigation/>
-            <br/>
-            <br/>
-            <br/>
+            <div className="scroll-spy-spacer" aria-hidden="true"/>
         </div>
     );
 }

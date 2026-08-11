@@ -2,3 +2,7 @@
 .app {
     height: 100%;
 }
+
+.scroll-spy-spacer {
+    height: 100vh;
+}
