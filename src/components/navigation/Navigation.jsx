@@ -1,13 +1,13 @@
 import * as React from "react";
-import BottomNavigation from "@material-ui/core/BottomNavigation";
+import BottomNavigation from "@mui/material/BottomNavigation";
 import Scroll from 'react-scroll';
-import WorkIcon from '@material-ui/icons/Work';
-import WorkOutlineIcon from '@material-ui/icons/WorkOutline';
-import FaceIcon from '@material-ui/icons/Face';
-import SettingsIcon from '@material-ui/icons/SettingsApplications';
-import LanguageIcon from '@material-ui/icons/Language';
-import CategoryIcon from '@material-ui/icons/Category';
-import HomeIcon from '@material-ui/icons/Home';
+import WorkIcon from '@mui/icons-material/Work';
+import WorkOutlineIcon from '@mui/icons-material/WorkOutlined';
+import FaceIcon from '@mui/icons-material/Face';
+import SettingsIcon from '@mui/icons-material/SettingsApplications';
+import LanguageIcon from '@mui/icons-material/Language';
+import CategoryIcon from '@mui/icons-material/Category';
+import HomeIcon from '@mui/icons-material/Home';
 
 import './Navigation.css';
 
@@ -82,6 +82,5 @@ export default class Navigation extends React.Component {
             </BottomNavigation>
         );
     }
-
 
 }

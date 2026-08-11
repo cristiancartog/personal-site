@@ -2,9 +2,9 @@ import * as React from "react";
 import ScreenBlock from "../screenblock/ScreenBlock";
 
 import './Hobbies.css';
-import Card from "@material-ui/core/Card";
-import CardContent from "@material-ui/core/CardContent";
-import Icon from "@material-ui/core/Icon";
+import Card from "@mui/material/Card";
+import CardContent from "@mui/material/CardContent";
+import Icon from "@mui/material/Icon";
 import BlockHeader from "../screenblock/BlockHeader";
 
 const hobbyStyles = {

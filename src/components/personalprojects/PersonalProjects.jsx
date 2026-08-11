@@ -5,8 +5,8 @@ import {VerticalTimeline, VerticalTimelineElement} from "react-vertical-timeline
 
 import './PersonalProcts.css';
 import BlockHeader from "../screenblock/BlockHeader";
-import WorkOutlineIcon from '@material-ui/icons/WorkOutline';
-import Chip from "@material-ui/core/Chip";
+import WorkOutlineIcon from '@mui/icons-material/WorkOutlined';
+import Chip from "@mui/material/Chip";
 
 export default class PersonalProjects extends React.Component {
 

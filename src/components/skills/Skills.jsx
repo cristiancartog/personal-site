@@ -2,15 +2,15 @@ import React from "react";
 import ScreenBlock from "../screenblock/ScreenBlock";
 import BlockHeader from "../screenblock/BlockHeader";
 
-import Card from "@material-ui/core/Card";
-import CardContent from "@material-ui/core/CardContent";
-import Avatar from "@material-ui/core/Avatar";
+import Card from "@mui/material/Card";
+import CardContent from "@mui/material/CardContent";
+import Avatar from "@mui/material/Avatar";
 
-import MoreHorizIcon from '@material-ui/icons/MoreHoriz'
-import StorageRoundedIcon from '@material-ui/icons/StorageRounded';
-import BuildRoundedIcon from '@material-ui/icons/BuildRounded';
-import LaptopIcon from '@material-ui/icons/LaptopWindows';
-import CallMergeIcon from '@material-ui/icons/CallMerge';
+import MoreHorizIcon from '@mui/icons-material/MoreHoriz'
+import StorageRoundedIcon from '@mui/icons-material/StorageRounded';
+import BuildRoundedIcon from '@mui/icons-material/BuildRounded';
+import LaptopIcon from '@mui/icons-material/LaptopWindows';
+import CallMergeIcon from '@mui/icons-material/CallMerge';
 
 import JavaIcon from './svgicons/JavaIcon';
 import JavascriptIcon from './svgicons/JavascripIcon';

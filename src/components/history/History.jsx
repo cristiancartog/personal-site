@@ -2,9 +2,9 @@ import React from "react";
 
 import {VerticalTimeline, VerticalTimelineElement} from "react-vertical-timeline-component";
 import 'react-vertical-timeline-component/style.min.css';
-import WorkIcon from '@material-ui/icons/Work';
-import SchoolIcon from '@material-ui/icons/School';
-import Button from "@material-ui/core/Button";
+import WorkIcon from '@mui/icons-material/Work';
+import SchoolIcon from '@mui/icons-material/School';
+import Button from "@mui/material/Button";
 
 import ScreenBlock from "../screenblock/ScreenBlock";
 import BlockHeader from "../screenblock/BlockHeader";

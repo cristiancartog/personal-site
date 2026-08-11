@@ -1,7 +1,6 @@
 import React from "react";
-import LazyLoad from 'react-lazyload';
-import CardContent from "@material-ui/core/CardContent";
-import Card from "@material-ui/core/Card";
+import CardContent from "@mui/material/CardContent";
+import Card from "@mui/material/Card";
 import ScreenBlock from "../screenblock/ScreenBlock";
 
 import './Certifications.css';
@@ -53,13 +52,11 @@ export default class Certifications extends React.Component {
                 <div className="certification">
                     {this.state.certificates.map((cert => {
                         return (
-                            <LazyLoad height={150} key={cert.name}>
-                                <div
-                                    className="certification-container">
+                            <div className="certification-container" key={cert.name}>
                                     <div className="certification">
                                         <Card className="certification-front">
                                             <CardContent>
-                                                <img alt={cert.name} src={'/certificates/' + cert.logo}/>
+                                                <img loading="lazy" alt={cert.name} src={'/certificates/' + cert.logo}/>
                                             </CardContent>
                                         </Card>
                                         <Card className="certification-back">
@@ -70,13 +67,12 @@ export default class Certifications extends React.Component {
 
                                                 <a target="_blank" href={'/certificates/' + cert.proofLink}
                                                    rel="noopener noreferrer">
-                                                    <img alt={cert.name} src={'/certificates/' + cert.proofImage}/>
+                                                    <img loading="lazy" alt={cert.name} src={'/certificates/' + cert.proofImage}/>
                                                 </a>
                                             </CardContent>
                                         </Card>
                                     </div>
-                                </div>
-                            </LazyLoad>
+                            </div>
                         );
                     }))}
                 </div>

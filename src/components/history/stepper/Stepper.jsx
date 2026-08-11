@@ -1,8 +1,8 @@
 import React from "react";
-import MobileStepper from "@material-ui/core/MobileStepper";
-import Button from "@material-ui/core/Button";
-import Chip from "@material-ui/core/Chip";
-import {KeyboardArrowLeft, KeyboardArrowRight} from "@material-ui/icons";
+import MobileStepper from "@mui/material/MobileStepper";
+import Button from "@mui/material/Button";
+import Chip from "@mui/material/Chip";
+import {KeyboardArrowLeft, KeyboardArrowRight} from "@mui/icons-material";
 
 import './Stepper.css';
 
@@ -64,9 +64,9 @@ export default class Stepper extends React.Component {
 
                 <MobileStepper
                     className="stepper-navigator"
+                    position="static"
                     variant="dots"
                     steps={this.state.assignments}
-                    position="static"
                     activeStep={this.state.step}
                     nextButton={
                         <Button size="small"
