@@ -1,0 +1,173 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "$id": "http://https://software-alchemy.ro/cv-generator/experience",
+  "definitions": {
+    "experience": {
+      "properties": {
+        "job-title": {
+          "type": "string"
+        },
+        "company": {
+          "type": "string"
+        },
+        "client": {
+          "type": "string"
+        },
+        "period": {
+          "type": "object",
+          "properties": {
+            "start-date": {
+              "type": "string"
+            },
+            "end-date": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "start-date"
+          ]
+        },
+        "project-name": {
+          "type": "string"
+        },
+        "project-synopsis": {
+          "type": "string"
+        },
+        "achievements": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "skills": {
+          "type": "array",
+          "items": {
+            "properties": {
+              "technology": {
+                "type": "string"
+              },
+              "version": {
+                "type": "string"
+              },
+              "proprietary": {
+                "type": "boolean"
+              },
+              "weight": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "visible": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "technology"
+            ]
+          }
+        }
+      },
+      "required": [
+        "job-title",
+        "company",
+        "period",
+        "project-name",
+        "project-synopsis",
+        "achievements",
+        "skills"
+      ]
+    },
+    "title": {
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "profession": {
+          "type": "string"
+        },
+        "occupation": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "name",
+        "profession",
+        "occupation"
+      ]
+    },
+    "contact-info": {
+      "properties": {
+        "location": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        },
+        "email": {
+          "$ref": "#/definitions/link"
+        },
+        "linked-in": {
+          "$ref": "#/definitions/link"
+        },
+        "github": {
+          "$ref": "#/definitions/link"
+        },
+        "website": {
+          "$ref": "#/definitions/link"
+        }
+      }
+    },
+    "link": {
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "type": "object",
+  "properties": {
+    "title": {
+      "$ref": "#/definitions/title"
+    },
+    "contact-info": {
+      "$ref": "#/definitions/contact-info"
+    },
+    "abouts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "education": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "certifications": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "experiences": {
+      "type": "array",
+      "items": [
+        {
+          "$ref": "#/definitions/experience"
+        }
+      ]
+    }
+  },
+  "required": [
+    "title",
+    "contact-info",
+    "abouts",
+    "education",
+    "experiences"
+  ]
+}

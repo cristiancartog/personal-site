@@ -1,0 +1,1606 @@
+{
+  "title": {
+    "name": "Cristian Cartog",
+    "profession": "Senior Java Fullstack Engineer",
+    "occupation": "Contractor • Freelancer"
+  },
+  "contact-info": {
+    "location": "Romania, EU",
+    "phone": "+40 744 423 988",
+    "email": {
+      "label": "cristiancartog.dev@gmail.com",
+      "url": "mailto:cristiancartog.dev@gmail.com"
+    },
+    "github": {
+      "label": "cristiancartog",
+      "url": "https://github.com/cristiancartog"
+    },
+    "linked-in": {
+      "label": "cristian-cartog-4ba98a66",
+      "url": "https://www.linkedin.com/in/cristian-cartog-4ba98a66"
+    },
+    "website": {
+      "label": "http://cristiancartog.epizy.com",
+      "url": "http://cristiancartog.epizy.com"
+    }
+  },
+  "abouts": [
+    "I am a consultant / contractor / freelancer with <b>{years-of-experience} years</b> of experience, <b>only interested in remote work.</b>",
+    "I help companies around the world implement maintainable, scalable and eﬃcient distributed systems.",
+    "Let’s connect and discuss how I can help your business!"
+  ],
+  "education": [
+    "Bachelor’s Degree in Automation and Computer Science \"Politehnica\"University of Timisoara (2009)"
+  ],
+  "certifications": [
+    "Oracle Certified Expert, Java EE 6 Persistence API Developer (2013)",
+    "Sun Certified Developer for Java Web Services 5 (2010)",
+    "Sun Certified Web Component Developer for J2EE 5 (2009)",
+    "Sun Certified Java Programmer for Java 6 (2009)",
+    "Cisco Certified Network Associate (2009)"
+  ],
+  "experiences": [
+    {
+      "job-title": "Senior Software Developer",
+      "company": "Intelligent IT",
+      "period": {
+        "start-date": "2024-10-01",
+        "end-date": "2026-05-31"
+      },
+      "project-name": "SmartBill Conta",
+      "project-synopsis": "Contributed to the development and modernization of SmartBill's accounting platform, one of Romania's leading accounting solutions serving tens of thousands of accounting firms and businesses. Worked on monolith decomposition initiatives, customer migration tooling, platform standardization, infrastructure optimization and architecture evaluations. Participated in backend development using Java EE, Spring Boot, JPA and Payara while supporting scalability, maintainability and future monetization efforts.",
+      "achievements": [
+        "modernized the Saga migration pipeline by supporting the vendor's new cloud database format and extracting conversion logic into a dedicated Spring Boot service, enabling continued onboarding of customers migrating from a competing accounting platform",
+        "reduced load on the primary accounting database by relocating high-volume operational logs to a dedicated datastore, helping improve scalability and control infrastructure costs",
+        "evaluated and prototyped multiple real-time messaging solutions (Ably, Pusher and Pub/Sub) to replace a fragile WebSocket implementation, validating an architecture resilient to backend redeployments and connection interruptions",
+        "extracted legacy data-import functionality into independently deployable Spring Boot services, improving separation of concerns and reducing operational responsibilities of the accounting monolith"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "21"
+        },
+        {
+          "technology": "EJB"
+        },
+        {
+          "technology": "Jakarta EE"
+        },
+        {
+          "technology": "JPA",
+          "weight": 0.75
+        },
+        {
+          "technology": "Spring Boot",
+          "weight": 0.25
+        },
+        {
+          "technology": "Payara"
+        },
+        {
+          "technology": "Redis",
+          "weight": 0.25
+        },
+        {
+          "technology": "maven"
+        },
+        {
+          "technology": "REST"
+        },
+        {
+          "technology": "web services"
+        },
+        {
+          "technology": "PostgreSQL",
+          "weight": 0.5
+        },
+        {
+          "technology": "junit",
+          "version": "5"
+        },
+        {
+          "technology": "mockito"
+        },
+        {
+          "technology": "flyway",
+          "weight": 0.5
+        },
+        {
+          "technology": "lombok"
+        },
+        {
+          "technology": "docker",
+          "weight": 0.25
+        },
+        {
+          "technology": "bash",
+          "weight": 0.25
+        },
+        {
+          "technology": "aws",
+          "weight": 0.5
+        },
+        {
+          "technology": "insomnia"
+        },
+        {
+          "technology": "eclipse link",
+          "weight": 0.25
+        },
+        {
+          "technology": "unix",
+          "weight": 0.25
+        },
+        {
+          "technology": "grafana",
+          "weight": 0.25
+        },
+        {
+          "technology": "GIT"
+        },
+        {
+          "technology": "GitHub"
+        },
+        {
+          "technology": "Qodana"
+        },
+        {
+          "technology": "integration testing",
+          "weight": 0.25
+        },
+        {
+          "technology": "Intellij Idea"
+        },
+        {
+          "technology": "JIRA"
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Software Developer",
+      "company": "Toptal",
+      "client": "Squarespace",
+      "period": {
+        "start-date": "2023-07-01",
+        "end-date": "2024-04-30"
+      },
+      "project-name": "Member Identity Platform",
+      "project-synopsis": "Contributed to a company-wide modernization initiative within the Member Identity Platform, focused on authentication and authorization microservices. The project involved migrating services from Jersey-based REST implementations to Spring MVC while aligning them with updated internal platform standards, build tooling, and API contract generation processes. Responsibilities included framework migration, OpenAPI adoption, generated client integration, test modernization, and adaptation of dependent services. Worked independently on the migration effort, navigating custom Gradle-based platform tooling and complex integration testing requirements to deliver production-ready service upgrades.",
+      "achievements": [
+        "migrated production microservices from Jersey to Spring MVC, adapting API contracts, build configuration, and automated test suites while preserving existing service behavior",
+        "redesigned service contract generation workflows by replacing Swagger-driven controller generation with OpenAPI specifications derived from Spring MVC implementations",
+        "modernized testing infrastructure by migrating JUnit 4, TestNG, and Spock test suites to JUnit 5 and resolving integration and end-to-end testing challenges introduced by the platform migration",
+        "implemented generated OpenAPI client modules and updated dependent services and integration tests to support the new contract model across multiple microservices"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "17"
+        },
+        {
+          "technology": "Spring Boot"
+        },
+        {
+          "technology": "REST"
+        },
+        {
+          "technology": "OpenAPI"
+        },
+        {
+          "technology": "Swagger"
+        },
+        {
+          "technology": "gradle"
+        },
+        {
+          "technology": "Junit"
+        },
+        {
+          "technology": "mockito"
+        },
+        {
+          "technology": "TestNG",
+          "weight": 0.25
+        },
+        {
+          "technology": "Spock",
+          "weight": 0.25
+        },
+        {
+          "technology": "integration testing"
+        },
+        {
+          "technology": "microservices"
+        },
+        {
+          "technology": "oauth2"
+        },
+        {
+          "technology": "web services"
+        },
+        {
+          "technology": "Artifactory"
+        },
+        {
+          "technology": "Sonar"
+        },
+        {
+          "technology": "Docker",
+          "weight": 0.25
+        },
+        {
+          "technology": "insomnia"
+        },
+        {
+          "technology": "bash",
+          "weight": 0.5
+        },
+        {
+          "technology": "CI/CD",
+          "weight": 0.25
+        },
+        {
+          "technology": "GIT"
+        },
+        {
+          "technology": "GitHub"
+        },
+        {
+          "technology": "Intellij Idea"
+        },
+        {
+          "technology": "JIRA"
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Software Developer",
+      "company": "Software Alchemy",
+      "client": "Hertz",
+      "period": {
+        "start-date": "2022-07-01",
+        "end-date": "2023-06-30"
+      },
+      "project-name": "Vehicle Class",
+      "project-synopsis": "Hertz was modernizing its reservation platform to replace legacy brand-specific systems with a shared backend architecture supporting the Hertz, Dollar and Thrifty brands. The initiative involved consolidating data from multiple legacy applications and databases into common service contracts consumed by new reservation workflows. I was responsible for implementing the vehicle information service, which exposed vehicle-class data through REST APIs and translated brand-specific vehicle information into a unified domain model. My work included service implementation, API refinement, automated testing, legacy-system analysis, and collaboration with architects and domain experts to resolve cross-brand data inconsistencies.",
+      "achievements": [
+        "implemented and delivered a Spring Boot vehicle information service that consolidated vehicle data from multiple legacy brand systems into a common model used by reservation services",
+        "collaborated with architects and domain teams to define and refine vehicle-data mappings and API contracts across Hertz, Dollar and Thrifty platforms",
+        "developed unit, integration and Karate test suites to validate service behavior and support production deployment of reservation-platform functionality",
+        "analyzed legacy Java 8 implementations and translated business rules into new Java 17 services as part of the reservation-platform modernization effort"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "17"
+        },
+        {
+          "technology": "Spring Boot"
+        },
+        {
+          "technology": "rest"
+        },
+        {
+          "technology": "swagger"
+        },
+        {
+          "technology": "Open API"
+        },
+        {
+          "technology": "SQL",
+          "weight": 0.25
+        },
+        {
+          "technology": "DB2",
+          "weight": 0.25
+        },
+        {
+          "technology": "SQL Server",
+          "weight": 0.25
+        },
+        {
+          "technology": "Junit"
+        },
+        {
+          "technology": "Mockito"
+        },
+        {
+          "technology": "Kubernetes",
+          "weight": 0.5
+        },
+        {
+          "technology": "Git"
+        },
+        {
+          "technology": "Github"
+        },
+        {
+          "technology": "CI/CD"
+        },
+        {
+          "technology": "Jenkins"
+        },
+        {
+          "technology": "Jira"
+        },
+        {
+          "technology": "integration testing"
+        },
+        {
+          "technology": "Intellij Idea"
+        },
+        {
+          "technology": "JPA"
+        },
+        {
+          "technology": "microservices"
+        },
+        {
+          "technology": "aws"
+        },
+        {
+          "technology": "web services"
+        },
+        {
+          "technology": "postman"
+        },
+        {
+          "technology": "flyway",
+          "weight": 0.25
+        },
+        {
+          "technology": "lombok"
+        },
+        {
+          "technology": "soap",
+          "weight": 0.25
+        },
+        {
+          "technology": "sonar"
+        },
+        {
+          "technology": "bash",
+          "weight": 0.25
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Java Software Engineer",
+      "company": "Toptal",
+      "client": "Uptick",
+      "period": {
+        "start-date": "2021-06-01",
+        "end-date": "2022-06-30"
+      },
+      "project-name": "Uptick Poker",
+      "project-synopsis": "The client needed to build a new poker platform to support online sit-and-go, cash games, and massive multi-table tournaments. The system needed to successfully compete and surpass all other poker platforms through better security, higher stakes, higher throughput, and transparency.",
+      "achievements": [
+        "<b>100% implementation</b> and test of the tournament dynamic seating mechanism for the massive multi-table tournaments",
+        "ensured the <b>successful start</b> of the multi-table tournament scenarios, which was the main purpose of the product",
+        "<b>reduced</b> defect analysis time <b>by 90%</b> through custom scenario-based scripts, bot players and smart log filters"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "17"
+        },
+        {
+          "technology": "Spring Boot"
+        },
+        {
+          "technology": "SQL"
+        },
+        {
+          "technology": "PostgreSQL"
+        },
+        {
+          "technology": "flyway"
+        },
+        {
+          "technology": "gRPC"
+        },
+        {
+          "technology": "RabbitMQ",
+          "weight": 0.25
+        },
+        {
+          "technology": "Kafka",
+          "weight": 0.5
+        },
+        {
+          "technology": "microservices"
+        },
+        {
+          "technology": "Maven"
+        },
+        {
+          "technology": "JUnit"
+        },
+        {
+          "technology": "Mockito"
+        },
+        {
+          "technology": "Docker"
+        },
+        {
+          "technology": "Kubernetes",
+          "weight": 0.75
+        },
+        {
+          "technology": "Git"
+        },
+        {
+          "technology": "GitLab"
+        },
+        {
+          "technology": "PlantUML",
+          "weight": 0.25
+        },
+        {
+          "technology": "Web Sockets",
+          "weight": 0.25
+        },
+        {
+          "technology": "Hibernate",
+          "weight": 0.75
+        },
+        {
+          "technology": "JPA",
+          "weight": 0.75
+        },
+        {
+          "technology": "AWS"
+        },
+        {
+          "technology": "web services"
+        },
+        {
+          "technology": "elk",
+          "weight": 0.5
+        },
+        {
+          "technology": "Artifactory"
+        },
+        {
+          "technology": "lombok"
+        },
+        {
+          "technology": "scrum"
+        },
+        {
+          "technology": "bash",
+          "weight": 0.5
+        },
+        {
+          "technology": "Intellij Idea"
+        },
+        {
+          "technology": "JIRA"
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Angular Developer",
+      "company": "Software Alchemy",
+      "client": "C.R.S. iiMotion",
+      "period": {
+        "start-date": "2022-04-01"
+      },
+      "project-name": "FlexiStage Configurator",
+      "project-synopsis": "The client needed a new flexible configuration application for their state-of-the-art optical devices for surgical procedures. Their old system, a static PHP website, required a four-hour manual intervention for each new supported parameter under test. New board types required unacceptable set-up time before they could be tested.",
+      "achievements": [
+        "<b>100% implementation</b> of the parameter configuration UI, along with test coverage",
+        "<b>saved 99%</b> of the developers' time when adding new configurations for new video boards",
+        "<b>reduced</b> development costs <b>by 30%</b> by building a mock back-end that simulates the UI interaction with the actual device, thus eliminating build, deploy, and cold-run downtimes on a real device"
+      ],
+      "skills": [
+        {
+          "technology": "Angular",
+          "version": "14"
+        },
+        {
+          "technology": "TypeScript"
+        },
+        {
+          "technology": "JavaScript"
+        },
+        {
+          "technology": "GitLab"
+        },
+        {
+          "technology": "NPM",
+          "weight": 0.25
+        },
+        {
+          "technology": "HTML",
+          "weight": 0.5
+        },
+        {
+          "technology": "Angular Material",
+          "weight": 0.5
+        },
+        {
+          "technology": "CSS",
+          "version": "3"
+        },
+        {
+          "technology": "Git"
+        },
+        {
+          "technology": "Web Sockets"
+        },
+        {
+          "technology": "Spring Boot",
+          "weight": 0.5
+        },
+        {
+          "technology": "NodeJS",
+          "weight": 0.5
+        },
+        {
+          "technology": "web services",
+          "weight": 0.5
+        },
+        {
+          "technology": "rest",
+          "weight": 0.5
+        },
+        {
+          "technology": "lombok"
+        },
+        {
+          "technology": "bash",
+          "weight": 0.25
+        },
+        {
+          "technology": "PlantUML",
+          "weight": 0.25
+        },
+        {
+          "technology": "insomnia"
+        },
+        {
+          "technology": "CI/CD",
+          "weight": 0.25
+        },
+        {
+          "technology": "Intellij Idea"
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Software Engineer",
+      "company": "Software Alchemy",
+      "client": "innio",
+      "period": {
+        "start-date": "2020-06-01",
+        "end-date": "2021-05-31"
+      },
+      "project-name": "Power Plant",
+      "project-synopsis": "The client is developing an online management/monitoring solution for its electricity producing hardware. Maintenance tasks and the associated scheduling, time tracking and billing are done by the company’s staﬀ using one integrated UI backed by microservices.",
+      "achievements": [
+        "<b>fully</b> implemented a service for generating multiple types of localized pdf reports used by about 600 employees",
+        "<b>reduced</b> unnecessary processing for the part configurator’s ingestion process <b>by 30%</b>",
+        "<b>eliminated</b> manual labor in invoice attachments generation by implementing an internal time/expenses accounting service"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "11"
+        },
+        {
+          "technology": "Spring Boot",
+          "version": "2.3"
+        },
+        {
+          "technology": "JPA",
+          "weight": 0.75
+        },
+        {
+          "technology": "Hibernate",
+          "weight": 0.25
+        },
+        {
+          "technology": "Junit"
+        },
+        {
+          "technology": "mockito",
+          "weight": 0.75
+        },
+        {
+          "technology": "Mysql",
+          "weight": 0.5
+        },
+        {
+          "technology": "PostgreSQL",
+          "weight": 0.5
+        },
+        {
+          "technology": "SQL",
+          "weight": 0.75
+        },
+        {
+          "technology": "microservices"
+        },
+        {
+          "technology": "Docker",
+          "weight": 0.5
+        },
+        {
+          "technology": "Kubernetes",
+          "weight": 0.5
+        },
+        {
+          "technology": "Swagger"
+        },
+        {
+          "technology": "Gradle"
+        },
+        {
+          "technology": "Jenkins"
+        },
+        {
+          "technology": "Git"
+        },
+        {
+          "technology": "GitHub"
+        },
+        {
+          "technology": "web services"
+        },
+        {
+          "technology": "REST"
+        },
+        {
+          "technology": "flyway",
+          "weight": 0.5
+        },
+        {
+          "technology": "lombok"
+        },
+        {
+          "technology": "scrum"
+        },
+        {
+          "technology": "unix",
+          "weight": 0.25
+        },
+        {
+          "technology": "bash",
+          "weight": 0.25
+        },
+        {
+          "technology": "sonar"
+        },
+        {
+          "technology": "nexus",
+          "weight": 0.5
+        },
+        {
+          "technology": "AWS",
+          "weight": 0.25
+        },
+        {
+          "technology": "insomnia"
+        },
+        {
+          "technology": "Intellij Idea"
+        },
+        {
+          "technology": "JIRA"
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Angular Developer",
+      "company": "We Love Cinema (usheru)",
+      "period": {
+        "start-date": "2020-09-01",
+        "end-date": "2022-03-31"
+      },
+      "project-name": "HFF (Home for Film)",
+      "project-synopsis": "The company is migrating its marketing platform from a monolith to microservices and is rewriting the JSF server-side rendered customer sites to separate Angular UIs. The pilot UI was completed in 5 months but was custom-tailored for just one client. A better approach was needed to deliver the functionality faster, to other clients.",
+      "achievements": [
+        "extracted and refactored reusable model, services and UI components in an NX monorepo, saving <b>~95%</b> of the eﬀort to create new apps for customers",
+        "<b>15% revenue increase</b> by developing a mechanism for custom movie pages and secured access to purchased movies",
+        "<b>reduced</b> load on the backend <b>by 30%</b> and improved responsiveness of the UI by better caching of common data and better initialization of common services"
+      ],
+      "skills": [
+        {
+          "technology": "JavaScript"
+        },
+        {
+          "technology": "TypeScript"
+        },
+        {
+          "technology": "Angular",
+          "version": "10"
+        },
+        {
+          "technology": "HTML",
+          "weight": 0.5
+        },
+        {
+          "technology": "CSS",
+          "weight": 0.5
+        },
+        {
+          "technology": "Angular CLI",
+          "weight": 0.5
+        },
+        {
+          "technology": "NX",
+          "weight": 0.5
+        },
+        {
+          "technology": "npm",
+          "weight": 0.5
+        },
+        {
+          "technology": "Scully",
+          "weight": 0.5
+        },
+        {
+          "technology": "Java",
+          "version": "8"
+        },
+        {
+          "technology": "REST"
+        },
+        {
+          "technology": "Gradle"
+        },
+        {
+          "technology": "AWS",
+          "weight": 0.25
+        },
+        {
+          "technology": "Git"
+        },
+        {
+          "technology": "GitHub"
+        },
+        {
+          "technology": "insomnia"
+        },
+        {
+          "technology": "web services"
+        },
+        {
+          "technology": "CI/CD",
+          "weight": 0.25
+        },
+        {
+          "technology": "Intellij Idea"
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Software Developer / Tech Lead ",
+      "company": "windeln.de",
+      "period": {
+        "start-date": "2016-05-01",
+        "end-date": "2020-05-31"
+      },
+      "project-name": "PIM (Product Information Manager)",
+      "project-synopsis": "The company uses its own PIM system which has a few issues: badly implemented, unscalable, untested, generated lots of data issues and was hard to maintain. A new PIM implementation was needed.",
+      "achievements": [
+        "<b>increased</b> the product processing speed <b>by 120%</b> by eliminating unnecessary conversions and migrating it to the newer versions of mongodb and elasticsearch",
+        "<b>increased</b> product validation throughput <b>by 600%</b> by rewriting the validation logic, moving it in a separate service and deploying it on multiple machines",
+        "<b>reduced</b> the indexing process <b>from 4h to 10 min</b> by creating a new reindexing service",
+        "<b>reduced</b> the technical debt <b>by 95%</b> (according to sonarqube) and <b>lead</b> a team of <b>5 developers</b>"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "8"
+        },
+        {
+          "technology": "Spring Boot",
+          "version": "2.1"
+        },
+        {
+          "technology": "ActiveMQ"
+        },
+        {
+          "technology": "RabbitMQ",
+          "weight": 0.25
+        },
+        {
+          "technology": "JavaScript"
+        },
+        {
+          "technology": "TypeScript"
+        },
+        {
+          "technology": "npm",
+          "weight": 0.25
+        },
+        {
+          "technology": "HTML",
+          "weight": 0.5
+        },
+        {
+          "technology": "CSS",
+          "weight": 0.5
+        },
+        {
+          "technology": "Groovy",
+          "weight": 0.25
+        },
+        {
+          "technology": "REST"
+        },
+        {
+          "technology": "Swagger",
+          "weight": 0.5
+        },
+        {
+          "technology": "Angular",
+          "version": "4"
+        },
+        {
+          "technology": "JUnit"
+        },
+        {
+          "technology": "lombok"
+        },
+        {
+          "technology": "Mockito"
+        },
+        {
+          "technology": "MongoDB"
+        },
+        {
+          "technology": "Maven"
+        },
+        {
+          "technology": "Elasticsearch"
+        },
+        {
+          "technology": "Kibana",
+          "weight": 0.5
+        },
+        {
+          "technology": "Jenkins"
+        },
+        {
+          "technology": "Nomad",
+          "weight": 0.25
+        },
+        {
+          "technology": "Git"
+        },
+        {
+          "technology": "BitBucket"
+        },
+        {
+          "technology": "web services"
+        },
+        {
+          "technology": "elk",
+          "weight": 0.25
+        },
+        {
+          "technology": "grafana",
+          "weight": 0.25
+        },
+        {
+          "technology": "Artifactory"
+        },
+        {
+          "technology": "scrum"
+        },
+        {
+          "technology": "insomnia"
+        },
+        {
+          "technology": "bash",
+          "weight": 0.25
+        },
+        {
+          "technology": "microservices"
+        },
+        {
+          "technology": "CI/CD",
+          "weight": 0.25
+        },
+        {
+          "technology": "integration testing",
+          "weight": 0.25
+        },
+        {
+          "technology": "Intellij Idea"
+        },
+        {
+          "technology": "JIRA"
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Software Developer / Tech Lead ",
+      "company": "windeln.de",
+      "period": {
+        "start-date": "2016-05-01",
+        "end-date": "2020-05-31"
+      },
+      "project-name": "KIM (Customer Information Manager)",
+      "project-synopsis": "The company has its own customer care application used by on/oﬀ-site employees to quickly solve customer issues regarding orders, products, vouchers, coupons, personal information, loyalty points, transactions and invoices, all during phone conversations.",
+      "achievements": [
+        "<b>reduced</b> agents’ call time <b>by 30%</b> by implementing a feature that enables order issues to be solved preemptively",
+        "<b>improved</b> agents’ productivity <b>by 10%</b> by providing easy access to detailed customer information in the UI",
+        "<b>reduced</b> technical debt <b>by 90%</b> (as reported by sonarqube) and mentored 2 developers"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "8"
+        },
+        {
+          "technology": "Spring Boot",
+          "version": "2.1"
+        },
+        {
+          "technology": "ActiveMQ"
+        },
+        {
+          "technology": "RabbitMQ",
+          "weight": 0.25
+        },
+        {
+          "technology": "JavaScript"
+        },
+        {
+          "technology": "TypeScript"
+        },
+        {
+          "technology": "REST"
+        },
+        {
+          "technology": "Swagger",
+          "weight": 0.25
+        },
+        {
+          "technology": "Angular",
+          "version": "1.5"
+        },
+        {
+          "technology": "HTML",
+          "weight": 0.5
+        },
+        {
+          "technology": "CSS",
+          "weight": 0.5
+        },
+        {
+          "technology": "JUnit"
+        },
+        {
+          "technology": "Mockito"
+        },
+        {
+          "technology": "MongoDB"
+        },
+        {
+          "technology": "SQL",
+          "weight": 0.25
+        },
+        {
+          "technology": "Elasticsearch"
+        },
+        {
+          "technology": "Kibana",
+          "weight": 0.25
+        },
+        {
+          "technology": "Maven"
+        },
+        {
+          "technology": "Jenkins",
+          "weight": 0.5
+        },
+        {
+          "technology": "Nomad",
+          "weight": 0.25
+        },
+        {
+          "technology": "microservices"
+        },
+        {
+          "technology": "Git"
+        },
+        {
+          "technology": "BitBucket"
+        },
+        {
+          "technology": "web services"
+        },
+        {
+          "technology": "elk",
+          "weight": 0.25
+        },
+        {
+          "technology": "Grafana",
+          "weight": 0.25
+        },
+        {
+          "technology": "Artifactory"
+        },
+        {
+          "technology": "scrum"
+        },
+        {
+          "technology": "insomnia"
+        },
+        {
+          "technology": "bash",
+          "weight": 0.25
+        },
+        {
+          "technology": "CI/CD",
+          "weight": 0.25
+        },
+        {
+          "technology": "JIRA"
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Software Developer",
+      "company": "Ropardo",
+      "client": "IBM",
+      "period": {
+        "start-date": "2014-08-01",
+        "end-date": "2016-04-30"
+      },
+      "project-name": "JRA (Job Role Advisor)",
+      "project-synopsis": "The company needed an application that would allow managers to set possible career paths and job roles for employees based on their skill sets.",
+      "achievements": [
+        "<b>reduced</b> decision maker's time <b>by 50%</b> by implementing batch processes that would automatically do employee-to-job role assignments",
+        "<b>implemented 20%</b> of the UI and core services and utilities",
+        "overall the application would <b>save 80%</b> of the managers’ time spent on employee skill evaluation. the company has around 350.000 employees"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "7"
+        },
+        {
+          "technology": "EJB",
+          "version": "3.1"
+        },
+        {
+          "technology": "JAX-RS"
+        },
+        {
+          "technology": "REST"
+        },
+        {
+          "technology": "JavaScript"
+        },
+        {
+          "technology": "Dojo",
+          "version": "8"
+        },
+        {
+          "technology": "WebSphere"
+        },
+        {
+          "technology": "SQL"
+        },
+        {
+          "technology": "Mybatis"
+        },
+        {
+          "technology": "DB2"
+        },
+        {
+          "technology": "Ant"
+        },
+        {
+          "technology": "IBM “Rational” tool suite",
+          "proprietary": true
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Software Developer / Tech Lead ",
+      "company": "Ropardo",
+      "client": "Fernbach Financial",
+      "period": {
+        "start-date": "2014-08-01",
+        "end-date": "2016-04-30"
+      },
+      "project-name": "Flex Finance",
+      "project-synopsis": "The client had an old, complex report generation suite heavily used in the banking sector. It was built on old, deprecated and proprietary technology, so the client wanted to migrate it to a newer technology stack.",
+      "achievements": [
+        "<b>lead</b> a team of <b>4 developers</b>, maintained the old system, and initiated the migration",
+        "<b>saved 10%</b> of the user’s time by implementing the final feature of the old system: an in-browser excel editing for report configuration",
+        "<b>created 30%</b> of the core services, defined the multi-module project structure and built the portal application"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "7"
+        },
+        {
+          "technology": "JSF",
+          "version": "2.1"
+        },
+        {
+          "technology": "PrimeFaces",
+          "version": "5"
+        },
+        {
+          "technology": "Wildfly",
+          "version": "8"
+        },
+        {
+          "technology": "JPA",
+          "weight": 0.5
+        },
+        {
+          "technology": "Hibernate",
+          "weight": 0.5
+        },
+        {
+          "technology": "Oracle DB",
+          "weight": 0.5
+        },
+        {
+          "technology": "flyway",
+          "weight": 0.5
+        },
+        {
+          "technology": "proprietary technology (DI framework, ORM framework, UI component suite)",
+          "proprietary": true,
+          "weight": 0.5
+        },
+        {
+          "technology": "Ant",
+          "weight": 0.5
+        },
+        {
+          "technology": "Maven",
+          "weight": 0.5
+        },
+        {
+          "technology": "SVN"
+        },
+        {
+          "technology": "Eclipse"
+        },
+        {
+          "technology": "scrum"
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Software Developer",
+      "company": "Mindmatics Labs",
+      "period": {
+        "start-date": "2012-05-01",
+        "end-date": "2014-08-31"
+      },
+      "project-name": "MCC (Mopay Configuration Center)",
+      "project-synopsis": "The client wanted all company oﬃce processes (user management, contract definitions, banking data management, package filtering, etc) to be done through one unified interface: a web application that would simulate a desktop environment (multiple windows, taskbar, start menu, control panel and notifications).",
+      "achievements": [
+        "<b>reduced</b> back-end latency <b>by 50%</b> through improved ORM mappings and better JPA queries.",
+        "<b>implemented 50%</b> of the features <b>and 70%</b> of the core services and utilities",
+        "<b>reduced</b> the application load time <b>by 80%</b> through a build configuration that generated a compressed, minified and obfuscated UI artifact."
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "6"
+        },
+        {
+          "technology": "Spring",
+          "version": "3"
+        },
+        {
+          "technology": "JPA",
+          "version": "2.1"
+        },
+        {
+          "technology": "SQL"
+        },
+        {
+          "technology": "Oracle DB"
+        },
+        {
+          "technology": "Tomcat",
+          "version": "7"
+        },
+        {
+          "technology": "REST"
+        },
+        {
+          "technology": "ExtJs",
+          "version": "4.2"
+        },
+        {
+          "technology": "HTML"
+        },
+        {
+          "technology": "CSS",
+          "version": "3"
+        },
+        {
+          "technology": "JUnit"
+        },
+        {
+          "technology": "Gradle"
+        },
+        {
+          "technology": "SVN"
+        },
+        {
+          "technology": "Jenkins"
+        },
+        {
+          "technology": "Eclipse"
+        },
+        {
+          "technology": "scrum"
+        },
+        {
+          "technology": "JIRA"
+        }
+      ]
+    },
+    {
+      "job-title": "Senior Software Developer",
+      "company": "Mindmatics Labs",
+      "period": {
+        "start-date": "2012-05-01",
+        "end-date": "2014-08-31"
+      },
+      "project-name": "Mopay Cockpit",
+      "project-synopsis": "This cash flow and KPI monitoring application is the main interface for the company’s clients. The company needed it to improve client retention and build trust so the user interface had to be sharp, polished and very responsive.",
+      "achievements": [
+        "<b>developed 50%</b> of the charts and graphs the client would see and <b>30%</b> of the business logic",
+        "<b>reduced by 50%</b> the response time of UI product classification tree component through better data modeling and improved traversal method",
+        "<b>reduced</b> technical debt <b>by 45%</b> and <b>improved</b> test code coverage <b>by 40%</b>"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "6"
+        },
+        {
+          "technology": "Spring",
+          "version": "3"
+        },
+        {
+          "technology": "Tomcat",
+          "version": "7"
+        },
+        {
+          "technology": "SQL"
+        },
+        {
+          "technology": "Oracle DB"
+        },
+        {
+          "technology": "Exasol",
+          "weight": 0.5
+        },
+        {
+          "technology": "JDBC"
+        },
+        {
+          "technology": "JavaScript"
+        },
+        {
+          "technology": "ExtJs",
+          "version": "4.2"
+        },
+        {
+          "technology": "HTML"
+        },
+        {
+          "technology": "CSS",
+          "version": "3"
+        },
+        {
+          "technology": "JUnit"
+        },
+        {
+          "technology": "Gradle"
+        },
+        {
+          "technology": "REST"
+        },
+        {
+          "technology": "SVN"
+        },
+        {
+          "technology": "Jenkins"
+        },
+        {
+          "technology": "Eclipse"
+        },
+        {
+          "technology": "scrum"
+        },
+        {
+          "technology": "JIRA"
+        }
+      ]
+    },
+    {
+      "job-title": "Software Developer",
+      "company": "Polisano",
+      "period": {
+        "start-date": "2011-08-01",
+        "end-date": "2012-04-30"
+      },
+      "project-name": "Reports",
+      "project-synopsis": "The client had a very old, unstable, insecure and unappealing reporting application consisting of 170 pages. He wanted a new one that would also provide basic features such as security, content restrictions based on user roles and permissions, better response time and most of all, stability.",
+      "achievements": [
+        "<b>implemented 100%</b> of the required functionality and provided clear guidelines for extension",
+        "<b>30% faster</b> report generation through better queries, caches, pagination and sorting mechanisms; <b>70% codebase reduction</b> compared to the older application",
+        "<b>saved 6%</b> of users’ time, daily, by not having the constant downtime",
+        "I introduced the concept of build tools (ant), feature tracking system (jira), source code versioning (SVN), refactoring and good programming principles, patterns and practices in a clueless it department"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "6"
+        },
+        {
+          "technology": "JSF",
+          "version": "2.1"
+        },
+        {
+          "technology": "Primefaces",
+          "version": "5"
+        },
+        {
+          "technology": "HTML"
+        },
+        {
+          "technology": "CSS"
+        },
+        {
+          "technology": "Wildfly"
+        },
+        {
+          "technology": "MySQL"
+        },
+        {
+          "technology": "ant"
+        },
+        {
+          "technology": "SVN",
+          "weight": 0.5
+        }
+      ]
+    },
+    {
+      "job-title": "Software Developer",
+      "company": "Polisano",
+      "period": {
+        "start-date": "2011-08-01",
+        "end-date": "2012-04-30"
+      },
+      "project-name": "Vacations & Travel Agents",
+      "project-synopsis": "These 2 internal applications, a vacation management system and a time/route/client/oﬀer tracking system needed only maintenance, but this quickly became too time-consuming because of the poor quality of the codebase.",
+      "achievements": [
+        "<b>reduced</b> the codebase <b>by 55%</b> and <b>reduced</b> application load time <b>by 15%</b> through massive refactoring and usage of OOP concepts and best practices",
+        "<b>saved 5%</b> of my time and <b>15%</b> of the users’ time by eliminating some of the recurring issues"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "5"
+        },
+        {
+          "technology": "servlets"
+        },
+        {
+          "technology": "JSP"
+        },
+        {
+          "technology": "JDBC"
+        },
+        {
+          "technology": "Tomcat",
+          "version": "6"
+        },
+        {
+          "technology": "MySQL"
+        },
+        {
+          "technology": "HTML"
+        },
+        {
+          "technology": "CSS",
+          "version": "2"
+        },
+        {
+          "technology": "JavaScript"
+        },
+        {
+          "technology": "jQuery"
+        },
+        {
+          "technology": "ant"
+        },
+        {
+          "technology": "Eclipse"
+        }
+      ]
+    },
+    {
+      "job-title": "Software Developer",
+      "company": "Oce",
+      "period": {
+        "start-date": "2008-08-01",
+        "end-date": "2011-07-31"
+      },
+      "project-name": "jPUI",
+      "project-synopsis": "The client wanted a full rewrite of a wide-format printer panel UI because of licensing issues in the UI library on the current version. The project was estimated for 9 months for 3 developers (and had a pessimistic aura as the initial implementation lasted 2.5 years with 5 developers).",
+      "achievements": [
+        "<b>saved 22%</b> of the budget by delivering the whole application <b>2 months earlier</b>",
+        "<b>improved</b> response time <b>by 50%</b>, and <b>reduced</b> codebase <b>by 40%</b> through refactoring and better use of swing",
+        "<b>reduced</b> technical debt <b>to 0</b> (according to findbugs and pmd)"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "5"
+        },
+        {
+          "technology": "Swing"
+        },
+        {
+          "technology": "JUnit"
+        },
+        {
+          "technology": "mockito"
+        },
+        {
+          "technology": "XML"
+        },
+        {
+          "technology": "Eclipse"
+        },
+        {
+          "technology": "scrum"
+        },
+        {
+          "technology": "ant"
+        }
+      ]
+    },
+    {
+      "job-title": "Software Developer",
+      "company": "Oce",
+      "period": {
+        "start-date": "2008-08-01",
+        "end-date": "2011-07-31"
+      },
+      "project-name": "Chinook",
+      "project-synopsis": "The client was developing a rich UI for high speed, high volume document printers and I was part of a team of 10 developers building the new UI.",
+      "achievements": [
+        "<b>saved 5%</b> of the product owner’s time by implementing a build-time translation processor",
+        "<b>saved 20%</b> of an operators’ workload by implementing a UI wizard that would guide them in fixing runtime printer issues",
+        "<b>developed 60%</b> of the components in the OTTK library, a Swing LookAndFeel based on Metal, which would become the standard component library for “Chinook” and subsequent printer UIs in the company"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "5"
+        },
+        {
+          "technology": "Swing"
+        },
+        {
+          "technology": "XML"
+        },
+        {
+          "technology": "XSLT"
+        },
+        {
+          "technology": "XSD"
+        },
+        {
+          "technology": "XPath"
+        },
+        {
+          "technology": "JAXB"
+        },
+        {
+          "technology": "JUnit"
+        },
+        {
+          "technology": "Eclipse"
+        },
+        {
+          "technology": "ant"
+        },
+        {
+          "technology": "scrum"
+        }
+      ]
+    },
+    {
+      "job-title": "Software Developer",
+      "company": "Continental AG",
+      "period": {
+        "start-date": "2006-12-01",
+        "end-date": "2008-08-31"
+      },
+      "project-name": "OPS & RVC (Radio Navigation System)",
+      "project-synopsis": "The client needed help fixing issues on the Optical Parking System and Rear View Camera control modules for the Radio Navigation System that was to be installed in Volkswagen, Seat and Skoda cars, starting 2009.",
+      "achievements": [
+        "<b>improved</b> RVC usability <b>by 10%</b> by fixing crucial issues in RVC that were constantly causing back screens",
+        "<b>improved</b> OPS usability <b>by 50%</b> by building the picture-in-picture functionality",
+        "<b>improved</b> test coverage by 60%"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "5"
+        },
+        {
+          "technology": "OSGI",
+          "weight": 0.25
+        },
+        {
+          "technology": "jMock",
+          "weight": 0.5
+        },
+        {
+          "technology": "Eclipse"
+        },
+        {
+          "technology": "scrum"
+        }
+      ]
+    },
+    {
+      "job-title": "Software Developer",
+      "company": "Continental AG",
+      "period": {
+        "start-date": "2006-12-01",
+        "end-date": "2008-08-31"
+      },
+      "project-name": "TAE (Test Automation Environment)",
+      "project-synopsis": "Test Automation Environment is a test runner/debugger capable of interpreting DSL instructions to command a car engine HIL device. The client wanted to assist engineers in writing the tests.",
+      "achievements": [
+        "<b>boosted</b> test writers’ productivity <b>by 50%</b> through the development of an eclipse plugin with editor support for syntax highlighting, code suggestions and completion, project management, outline view and debugger integration with TAE",
+        "further <b>saved 30%</b> of the test writers’ time by implementing a UI and data processing library for a test generator tool"
+      ],
+      "skills": [
+        {
+          "technology": "Java",
+          "version": "5"
+        },
+        {
+          "technology": "Python",
+          "version": "2.7",
+          "weight": 0.5
+        },
+        {
+          "technology": "wxPython",
+          "weight": 0.5
+        },
+        {
+          "technology": "Eclipse RCP",
+          "weight": 0.5
+        },
+        {
+          "technology": "SVN",
+          "weight": 0.5
+        },
+        {
+          "technology": "Eclipse"
+        }
+      ]
+    }
+  ]
+}
+
