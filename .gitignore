@@ -3,6 +3,7 @@
 # IDE
 /.idea
 *.iml
+/.openidea
 
 # dependencies
 /node_modules
