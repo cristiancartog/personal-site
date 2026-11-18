@@ -23,11 +23,11 @@ No environment variables are required. Development and preview ports are configu
 | --- | --- |
 | `npm ci` | Install the exact dependencies from `package-lock.json`. |
 | `npm start` / `npm run dev` | Start the development server. |
-| `npm test` | Run the resume model and service tests using Node's built-in test runner. |
+| `npm test` | Run the resume model, service, and history mapping tests using Node's built-in test runner. |
 | `npm run build` | Build the production site into `dist/`. |
 | `npm run preview` | Serve an existing production build locally on port 2000 by default. |
 
-The test suite covers resume field mapping, validation errors, optional values, caching, and immutability. It does not exercise the React UI. There are currently no lint or browser test scripts.
+The test suite covers resume field mapping, validation errors, optional values, caching, immutability, and history position grouping and assignment mapping. It does not exercise the React UI. There are currently no lint or browser test scripts.
 
 ## Project layout
 
@@ -37,7 +37,7 @@ src/
   index.jsx                 React root and global stylesheet import
   App.jsx                   Page sections and their display order
   components/               Section components and adjacent CSS files
-    history/positions.js    Work history currently displayed on the site
+    history/positions.js    Maps resume experiences to timeline jobs and assignments
     history/stepper/         Per-job assignment navigation
     navigation/             Bottom navigation and scroll tracking
     screenblock/            Shared section layout and headings
@@ -51,13 +51,13 @@ vite.config.mjs             React plugin and local server settings
 
 ## Updating site content
 
-**The displayed sections currently use content defined in the components, not `resume.json`.** The structured resume service is available for future integration. Editing the JSON alone will not update the visible portfolio.
+**Work history reads from `resume.json` through the structured resume service.** The other displayed sections still use content defined in their components.
 
 | Content | Location |
 | --- | --- |
 | Name, headline, biography, and contact button | `src/components/home/Home.jsx` and `src/components/aboutme/AboutMe.jsx` |
 | Social links | `src/components/topbar/socialnetworks/SocialNetworks.jsx` |
-| Jobs and assignments | `src/components/history/positions.js` |
+| Jobs and assignments | `resume.json` (`experiences`), mapped by `src/components/history/positions.js` |
 | Education | `src/components/history/History.jsx` |
 | Projects, skills, certifications, hobbies, and languages | Their respective folders in `src/components/` |
 | Section order and navigation targets | `src/App.jsx` and `src/components/navigation/Navigation.jsx` |
@@ -84,6 +84,8 @@ const resume = getResume();
 ```
 
 The service imports the JSON at build time, validates it with `createResume`, and returns the same deeply frozen model on subsequent calls. It requires no network request or loading state. Production data changes require a rebuild once a component uses this service.
+
+The history mapper groups experiences with the same company, job title, and period into one timeline position, preserving the order of positions and assignments from the JSON. Different roles or periods remain separate positions. Missing end dates indicate current positions. Project synopses become descriptions, achievements become plain-text summaries (with bold tags removed), and visible skills become technology/version labels. Education remains defined in `History.jsx`.
 
 [resume.mjs](src/models/resume.mjs) defines the model with JSDoc types and maps hyphenated JSON keys to camelCase properties, such as `job-title` to `jobTitle` and `period.start-date` to `period.startDate`.
 

@@ -23,7 +23,7 @@
   "scripts": {
     "start": "vite",
     "dev": "vite",
-    "test": "node --test src/services/resumeService.test.mjs",
+    "test": "node --test src/services/resumeService.test.mjs src/components/history/positions.test.mjs",
     "build": "vite build",
     "preview": "vite preview"
   }

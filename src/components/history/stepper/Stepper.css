@@ -7,16 +7,33 @@
     margin-bottom: 10px;
 }
 
-.paper-container {
+#history .paper-container {
     position: relative;
-    height: 400px;
     min-height: 200px;
 }
 
-.skills {
+#history .paper-container .description > p:last-child {
+    white-space: pre-line;
+}
+
+#history .paper-container .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
     margin-bottom: 10px;
-    position: absolute;
-    bottom: 0;
+}
+
+#history .paper-container .skills .spaced {
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+#history .paper-container .skills .MuiChip-label {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    padding-top: 6px;
+    padding-bottom: 6px;
 }
 
 
