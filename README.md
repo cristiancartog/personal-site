@@ -1,79 +1,110 @@
-# Personal site
+# Cristian Cartog's personal site
 
-Cristian Cartog's personal website, built with React, Material UI, and Vite.
+A single-page portfolio and resume built with React 19, Material UI 9, and Vite 8. It presents a biography, work experience and education, personal projects, skills, certifications, hobbies, and languages.
 
-## Requirements
+The site uses smooth scrolling with a fixed bottom navigation bar, timelines for experience and projects, and an assignment stepper within each job. Resume PDFs and certificate documents are served as static assets. There is no application backend.
 
-- Node.js 20.19 or newer (Node.js 22.12+ is also supported)
-- npm 10 or newer
+## Getting started
 
-## Development
+Use Node.js 22.12 or newer and npm. The installed Vite tooling also supports Node.js 20 starting at 20.19.
 
-Install dependencies and start the development server:
-
-```bash
+```sh
 npm ci
 npm start
 ```
 
-The site is served at <http://localhost:2000> and reloads when source files change.
+Open <http://localhost:2000>. Vite reloads the page as source files change. `npm run dev` is an alias for `npm start`.
 
-## Production build
+No environment variables are required. Development and preview ports are configured in [vite.config.mjs](vite.config.mjs); the existing `.env` entry `PORT=2000` is not read by that configuration. Vite may select another port if 2000 is occupied; check the terminal output.
 
-```bash
-npm run build
+## Commands
+
+| Command | Purpose |
+| --- | --- |
+| `npm ci` | Install the exact dependencies from `package-lock.json`. |
+| `npm start` / `npm run dev` | Start the development server. |
+| `npm test` | Run the resume model and service tests using Node's built-in test runner. |
+| `npm run build` | Build the production site into `dist/`. |
+| `npm run preview` | Serve an existing production build locally on port 2000 by default. |
+
+The test suite covers resume field mapping, validation errors, optional values, caching, and immutability. It does not exercise the React UI. There are currently no lint or browser test scripts.
+
+## Project layout
+
+```text
+index.html                  HTML entry point, metadata, and icon links
+src/
+  index.jsx                 React root and global stylesheet import
+  App.jsx                   Page sections and their display order
+  components/               Section components and adjacent CSS files
+    history/positions.js    Work history currently displayed on the site
+    history/stepper/         Per-job assignment navigation
+    navigation/             Bottom navigation and scroll tracking
+    screenblock/            Shared section layout and headings
+  models/resume.mjs         Resume validation and application model
+  services/                 Cached resume service and its tests
+public/                     Photos, icons, resume PDFs, and certificates
+resume.json                 Structured resume data
+resume-schema.json          Resume format, expressed as JSON Schema draft-04
+vite.config.mjs             React plugin and local server settings
 ```
 
-The optimized static site is written to `dist/`. To inspect that build locally:
+## Updating site content
 
-```bash
-npm run preview
-```
+**The displayed sections currently use content defined in the components, not `resume.json`.** The structured resume service is available for future integration. Editing the JSON alone will not update the visible portfolio.
 
-## Main dependencies
+| Content | Location |
+| --- | --- |
+| Name, headline, biography, and contact button | `src/components/home/Home.jsx` and `src/components/aboutme/AboutMe.jsx` |
+| Social links | `src/components/topbar/socialnetworks/SocialNetworks.jsx` |
+| Jobs and assignments | `src/components/history/positions.js` |
+| Education | `src/components/history/History.jsx` |
+| Projects, skills, certifications, hobbies, and languages | Their respective folders in `src/components/` |
+| Section order and navigation targets | `src/App.jsx` and `src/components/navigation/Navigation.jsx` |
+| Page title and description | `index.html` |
+| App name and icons | `public/manifest.json` and the icon files in `public/` |
 
-- React 19
-- Material UI 9
-- `react-vertical-timeline-component` 4
-- Vite 8
+Assets in `public/` are referenced from the site root: for example, `public/me.jpg` is available at `/me.jpg`. Download buttons link to `/CV-CristianCartog-simple.pdf` and `/CV-CristianCartog-full.pdf`. Certificate filenames are configured in `Certifications.jsx` and resolve under `/certificates/`.
 
-Certificate images use the browser's native `loading="lazy"` behavior, avoiding an extra React-specific lazy-load dependency.
+Section styles live beside their components; shared typography and layout rules are in `src/index.css` and `src/App.css`. Navigation targets must match the section IDs. After layout changes, check scrolling and the bottom navigation at desktop and mobile widths, including the final Languages section. For history changes, also check the assignment stepper's first and last steps.
 
-## Resume data
+### Structured resume API
 
-The project-root `resume.json` is the content source, with its format described by
-`resume-schema.json`. The data layer is ready for components to consume; the current
-components still use their existing content.
+[resume.json](resume.json) contains title, contact information, about text, education, optional certifications, and experiences with achievements and skill metadata. Hobbies, languages, and personal projects are outside this format.
 
-`src/models/resume.mjs` defines JSDoc types for the resume, title, contact information,
-links, periods, experiences, and skills. `createResume(parsedJson)` validates known
-fields and creates a model with camelCase names, such as `contactInfo.linkedIn`,
-`experience.jobTitle`, `experience.projectName`, and `experience.period.startDate`.
-Invalid data throws a `TypeError` identifying the source field, for example
-`resume.experiences[1].skills[0].weight`.
-
-Components can read the file through `src/services/resumeService.mjs`:
+Components can access the data synchronously through [resumeService.mjs](src/services/resumeService.mjs). For example, from `src/App.jsx`:
 
 ```jsx
 import { getResume } from './services/resumeService.mjs';
 
 const resume = getResume();
 // resume.title.name
-// resume.abouts
+// resume.contactInfo.linkedIn
 // resume.experiences[0].projectName
 ```
 
-The service bundles the root JSON through Vite and returns a cached, deeply frozen
-model synchronously, with no network request or loading state. Rebuild production
-after editing the JSON. Optional certifications default to an empty array; other
-optional fields remain `undefined`. Dates remain strings and experience order is
-preserved. About text retains its HTML and `{years-of-experience}` placeholder;
-formatting that text belongs to the consuming component.
+The service imports the JSON at build time, validates it with `createResume`, and returns the same deeply frozen model on subsequent calls. It requires no network request or loading state. Production data changes require a rebuild once a component uses this service.
 
-The parser enforces object shapes and validates **every** experience. The supplied
-schema uses a tuple-style `experiences.items` array, which by itself only validates
-the first experience in a standard draft-04 validator. The parser is specific to
-this resume format; changes to the schema should also be reflected in the model.
-Hobbies, languages, and personal projects are not part of this schema.
+[resume.mjs](src/models/resume.mjs) defines the model with JSDoc types and maps hyphenated JSON keys to camelCase properties, such as `job-title` to `jobTitle` and `period.start-date` to `period.startDate`.
 
-Run the data layer tests with `npm test`.
+- Invalid known fields throw a `TypeError` with the source field path, for example `resume.experiences[1].skills[0].weight`.
+- Unknown fields are ignored. Optional fields may be omitted, but explicit `null` values are invalid. Omitted certifications default to `[]`; other optional fields remain `undefined`.
+- Dates remain strings, experience order is preserved, and skill weights must be between 0 and 1.
+- About text retains its HTML and `{years-of-experience}` placeholder. Consuming components are responsible for formatting it.
+
+The parser validates every experience. The schema's tuple-style `experiences.items` array only constrains the first experience in a standard draft-04 validator, so schema validation alone does not replace the parser's checks.
+
+## Building and hosting
+
+```sh
+npm run build
+npm run preview
+```
+
+Deploy the contents of `dist/` to a static web host. Vite copies `public/` assets into that output. `npm run preview` is for local inspection of the build.
+
+The current configuration and asset URLs assume hosting at the domain root. Hosting under a subdirectory requires updating Vite's `base` and root-relative asset links. The HTML also loads the Material Icons stylesheet from Google Fonts.
+
+## Coding agents
+
+[AGENTS.md](AGENTS.md) holds the shared coding instructions. [CLAUDE.md](CLAUDE.md) and [GEMINI.md](GEMINI.md) import that file so instructions are maintained in one place. Project documentation belongs in this README.
